@@ -1,0 +1,25 @@
+default:
+Test Results over 1000 episodes:
+Win Rate: 42.3%
+Average Reward: -0.061
+Standard Deviation: 0.950
+
+small rate:
+Test Results over 1000 episodes:
+Win Rate: 43.4%
+Average Reward: -0.046
+Standard Deviation: 0.955
+
+high rate:
+Test Results over 1000 episodes:
+Win Rate: 42.2%
+Average Reward: -0.056
+Standard Deviation: 0.947
+
+low training episodes:
+Test Results over 1000 episodes:
+Win Rate: 41.4%
+Average Reward: -0.086
+Standard Deviation: 0.952
+
+Bigger rate did stabilise the error more quickly, but smaller resulted in a better result, since bigger causes overcorrection

@@ -1,0 +1,26 @@
+drone
+
+Fully (depends of the sensors it has) - can see the sky around it(limited by range of sensors of course), maybe communication with other drones?
+Determinisitc - just moves to a location, and drops package when there. Of course since it operates in the real world, there are things like birds that
+may interfere, but generally aren't a problem
+Sequential - Moves in space, once it has reached a location, leave package and return (dropping package dependant on reaching location)
+Dynamic - generally the world won't change, unless something catastrophic happens (drop off location sinks into a giant sinkhole, but this is a fringe
+happening) - weather might affect the drone (big storms/blizzards/very high wind maybe most likely, stuff like tsunamis in some places)
+Discrete - the actions are probably move to location, drop package, return, with some states for handling problem cases
+single-agent - generally drops it alone, if other drones, they won't interfere (if drones become common, they may have to avoid collisions)
+
+poker
+partially - only sees the own and played cards
+stochastic - card games and human actions random
+episodic - rounds are generally separate from each other
+dynamic - new cards may be played by humans that change the agents outcome
+discrete - only so many variations of cards, finite number of actions for a player in a poker game
+singe-agent - unless other humans are considered agents? 
+
+chatbot
+fully - sees the customers questions
+stochastic - human may give random questions
+sequential(kinda both) - agent sometimes may ask clarifying questions related to humans question
+dynamic - maybe human phrases question wrong, corrects themself later
+continuois - depends on the question
+single-agent - alone in the chat environment
